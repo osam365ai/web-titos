@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Únete al Equipo | Tito's Alitas Adictivas</title>
+  <meta name="description" content="Únete al equipo de Tito's Alitas Adictivas. Buscamos meseros, hostess, parrilleros, ayudantes de cocina y cocineros. Sueldos competitivos y buen ambiente." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Tito's Alitas Adictivas" />
+  <link rel="canonical" href="https://www.titosalitas.com/reclutamiento.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Únete al Equipo | Tito's Alitas Adictivas" />
+  <meta property="og:description" content="Trabaja con nosotros en Tito's Alitas Adictivas. Sueldos competitivos, buen ambiente y crecimiento profesional." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.titosalitas.com/reclutamiento.html" />
+  <meta property="og:image" content="https://www.titosalitas.com/assets/alitas.jpg" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Tito's Alitas Adictivas" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-primary: #FF5500;
+      --color-primary-dark: #CC4400;
+      --color-dark: #111111;
+      --color-dark-2: #1e1e1e;
+      --color-gray: #555555;
+      --color-light-gray: #f2f2f2;
+      --color-light: #fafafa;
+      --color-white: #ffffff;
+      --font-display: 'Bebas Neue', sans-serif;
+      --font-body: 'Work Sans', sans-serif;
+      --radius: 8px;
+      --shadow: 0 4px 20px rgba(0,0,0,0.10);
+      --shadow-md: 0 8px 32px rgba(0,0,0,0.14);
+      --transition: 0.25s ease;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--color-dark); background: var(--color-white); overflow-x: hidden; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* HEADER */
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(17,17,17,0.96); backdrop-filter: blur(8px); border-bottom: 2px solid var(--color-primary); }
+    .header-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; height: 68px; }
+    .logo-link img { height: 48px; width: auto; object-fit: contain; }
+    nav ul { display: flex; gap: 32px; align-items: center; }
+    nav a { font-family: var(--font-body); font-weight: 600; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-white); transition: color var(--transition); }
+    nav a:hover, nav a.active { color: var(--color-primary); }
+    .header-phone { background: var(--color-primary); color: var(--color-white); padding: 8px 18px; border-radius: var(--radius); font-weight: 700; font-size: 13px; letter-spacing: 0.5px; transition: background var(--transition); }
+    .header-phone:hover { background: var(--color-primary-dark); }
+    .burger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .burger span { display: block; width: 24px; height: 2px; background: var(--color-white); border-radius: 2px; }
+    .mobile-nav { display: none; flex-direction: column; background: var(--color-dark-2); padding: 16px 24px 24px; border-top: 1px solid rgba(255,255,255,0.08); }
+    .mobile-nav a { color: var(--color-white); font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.07); transition: color var(--transition); }
+    .mobile-nav a:hover { color: var(--color-primary); }
+    .mobile-nav a:last-child { border-bottom: none; }
+    .mobile-nav.open { display: flex; }
+
+    /* HERO */
+    .hero-reclu {
+      min-height: 88vh;
+      background: linear-gradient(135deg, #0d0d0d 0%, #2a1000 60%, #1a0800 100%);
+      display: flex; align-items: center;
+      padding: 120px 24px 80px;
+      position: relative; overflow: hidden;
+    }
+    .hero-reclu::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('assets/los-inicios.jpeg') center/cover no-repeat;
+      opacity: 0.12;
+    }
+    .hero-reclu::after {
+      content: '';
+      position: absolute; bottom: 0; left: 0; right: 0; height: 120px;
+      background: linear-gradient(to bottom, transparent, var(--color-white));
+    }
+    .hero-inner { max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .hero-tag { display: inline-block; background: var(--color-primary); color: var(--color-white); font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 6px 16px; border-radius: 4px; margin-bottom: 24px; }
+    .hero-title { font-family: var(--font-display); font-size: clamp(52px, 7vw, 96px); color: var(--color-white); line-height: 0.92; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 28px; }
+    .hero-title span { color: var(--color-primary); }
+    .hero-subtitle { font-size: 17px; color: rgba(255,255,255,0.72); line-height: 1.7; margin-bottom: 40px; max-width: 480px; }
+    .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn-primary { background: var(--color-primary); color: var(--color-white); font-weight: 700; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 16px 36px; border-radius: var(--radius); border: 2px solid var(--color-primary); transition: all var(--transition); display: inline-block; }
+    .btn-primary:hover { background: var(--color-primary-dark); border-color: var(--color-primary-dark); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: var(--color-white); font-weight: 700; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 16px 36px; border-radius: var(--radius); border: 2px solid rgba(255,255,255,0.35); transition: all var(--transition); display: inline-block; }
+    .btn-outline:hover { border-color: var(--color-white); background: rgba(255,255,255,0.08); transform: translateY(-2px); }
+
+    .hero-beneficios { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .hero-beneficio { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 22px 18px; backdrop-filter: blur(4px); }
+    .hero-beneficio-icon { font-size: 28px; margin-bottom: 10px; }
+    .hero-beneficio-title { font-family: var(--font-display); font-size: 20px; color: var(--color-white); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+    .hero-beneficio-desc { font-size: 12px; color: rgba(255,255,255,0.55); line-height: 1.5; }
+
+    /* SECTIONS */
+    section { padding: 90px 24px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-tag { display: inline-block; background: var(--color-primary); color: var(--color-white); font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 5px 14px; border-radius: 4px; margin-bottom: 16px; }
+    .section-title { font-family: var(--font-display); font-size: clamp(36px, 5vw, 60px); line-height: 1; letter-spacing: 1px; text-transform: uppercase; color: var(--color-dark); margin-bottom: 16px; }
+    .section-title span { color: var(--color-primary); }
+    .section-subtitle { font-size: 16px; color: var(--color-gray); max-width: 560px; line-height: 1.7; margin-bottom: 56px; }
+    .section-header { margin-bottom: 56px; }
+    .centered { text-align: center; }
+    .centered .section-subtitle { margin-left: auto; margin-right: auto; }
+
+    /* VACANTES */
+    .vacantes-section { background: var(--color-light); }
+    .vacantes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .vacante-card {
+      background: var(--color-white); border-radius: 16px; padding: 36px 32px;
+      border: 2px solid var(--color-light-gray);
+      transition: all var(--transition); position: relative; overflow: hidden;
+    }
+    .vacante-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: var(--color-primary); transform: scaleX(0); transform-origin: left;
+      transition: transform var(--transition);
+    }
+    .vacante-card:hover { border-color: var(--color-primary); box-shadow: var(--shadow-md); transform: translateY(-4px); }
+    .vacante-card:hover::before { transform: scaleX(1); }
+    .vacante-icon { font-size: 44px; margin-bottom: 20px; }
+    .vacante-puesto { font-family: var(--font-display); font-size: 30px; color: var(--color-dark); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; line-height: 1; }
+    .vacante-desc { font-size: 14px; color: var(--color-gray); line-height: 1.7; margin-bottom: 20px; }
+    .vacante-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .vacante-tag { background: var(--color-light-gray); color: var(--color-gray); font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 20px; }
+    .vacante-tag.destacado { background: rgba(255,85,0,0.1); color: var(--color-primary); }
+    .btn-vacante { display: inline-block; background: transparent; color: var(--color-primary); font-weight: 700; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; padding: 10px 22px; border-radius: var(--radius); border: 2px solid var(--color-primary); transition: all var(--transition); }
+    .btn-vacante:hover { background: var(--color-primary); color: var(--color-white); }
+
+    /* CULTURA */
+    .cultura-section { background: var(--color-dark); }
+    .cultura-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .cultura-text .section-title { color: var(--color-white); margin-bottom: 20px; }
+    .cultura-text p { font-size: 15px; color: rgba(255,255,255,0.65); line-height: 1.8; margin-bottom: 16px; }
+    .cultura-img { border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-md); }
+    .cultura-img img { width: 100%; height: 400px; object-fit: cover; }
+
+    /* CÓMO APLICAR */
+    .aplicar-section { background: var(--color-white); }
+    .aplicar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .aplicar-card { background: var(--color-light); border-radius: 16px; padding: 40px 32px; text-align: center; border: 1px solid var(--color-light-gray); transition: all var(--transition); }
+    .aplicar-card:hover { border-color: var(--color-primary); transform: translateY(-4px); box-shadow: var(--shadow); }
+    .aplicar-num { width: 56px; height: 56px; border-radius: 50%; background: var(--color-primary); color: var(--color-white); font-family: var(--font-display); font-size: 28px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
+    .aplicar-title { font-family: var(--font-display); font-size: 26px; color: var(--color-dark); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+    .aplicar-desc { font-size: 14px; color: var(--color-gray); line-height: 1.7; margin-bottom: 20px; }
+    .aplicar-link { font-size: 13px; font-weight: 700; color: var(--color-primary); letter-spacing: 0.5px; }
+
+    /* FORMULARIO */
+    .form-section { background: var(--color-light); }
+    .form-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .form-text .section-title { margin-bottom: 20px; }
+    .form-text p { font-size: 15px; color: var(--color-gray); line-height: 1.75; margin-bottom: 32px; }
+    .form-contact-items { display: flex; flex-direction: column; gap: 20px; }
+    .form-contact-item { display: flex; align-items: center; gap: 14px; }
+    .contact-icon { width: 44px; height: 44px; border-radius: 10px; background: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+    .contact-info-label { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--color-primary); margin-bottom: 2px; }
+    .contact-info-value { font-size: 15px; font-weight: 600; color: var(--color-dark); }
+
+    .reclu-form { background: var(--color-white); border-radius: 20px; padding: 40px; box-shadow: var(--shadow); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-group label { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-dark); }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 12px 16px; border: 2px solid var(--color-light-gray); border-radius: var(--radius);
+      font-family: var(--font-body); font-size: 14px; color: var(--color-dark);
+      background: var(--color-light); transition: border-color var(--transition); outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--color-primary); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-submit { width: 100%; padding: 16px; background: var(--color-primary); color: var(--color-white); font-family: var(--font-body); font-weight: 800; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; border: none; border-radius: var(--radius); cursor: pointer; transition: all var(--transition); }
+    .form-submit:hover { background: var(--color-primary-dark); transform: translateY(-2px); }
+    .form-note { font-size: 12px; color: var(--color-gray); text-align: center; margin-top: 12px; }
+
+    /* CTA FINAL */
+    .cta-reclu { background: linear-gradient(135deg, var(--color-primary) 0%, #cc3300 100%); text-align: center; padding: 100px 24px; }
+    .cta-reclu .section-title { color: var(--color-white); margin-bottom: 20px; }
+    .cta-reclu p { font-size: 17px; color: rgba(255,255,255,0.85); max-width: 560px; margin: 0 auto 40px; line-height: 1.7; }
+    .btn-white { background: var(--color-white); color: var(--color-primary); font-weight: 800; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 18px 44px; border-radius: var(--radius); border: 2px solid var(--color-white); transition: all var(--transition); display: inline-block; }
+    .btn-white:hover { background: transparent; color: var(--color-white); transform: translateY(-2px); }
+
+    /* FOOTER */
+    .footer { background: #0a0a0a; padding: 70px 24px 30px; }
+    .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-brand img { height: 52px; width: auto; margin-bottom: 20px; }
+    .footer-brand p { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; max-width: 280px; }
+    .footer-col h4 { font-family: var(--font-display); font-size: 18px; color: var(--color-white); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col a { font-size: 14px; color: rgba(255,255,255,0.5); transition: color var(--transition); }
+    .footer-col a:hover { color: var(--color-primary); }
+    .footer-bottom { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding-top: 28px; flex-wrap: wrap; gap: 12px; }
+    .footer-copy { font-size: 13px; color: rgba(255,255,255,0.3); }
+    .social-links { display: flex; gap: 16px; }
+    .social-links a { font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.4); transition: color var(--transition); }
+    .social-links a:hover { color: var(--color-primary); }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+      .cultura-inner { grid-template-columns: 1fr; gap: 48px; }
+      .form-inner { grid-template-columns: 1fr; gap: 48px; }
+    }
+    @media (max-width: 900px) {
+      .vacantes-grid { grid-template-columns: 1fr 1fr; }
+      .aplicar-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      nav { display: none; }
+      .header-phone { display: none; }
+      .burger { display: flex; }
+      .hero-beneficios { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 580px) {
+      .vacantes-grid { grid-template-columns: 1fr; }
+      .hero-beneficios { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/logo.png" alt="Tito's Alitas Adictivas - Logo" />
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Menú</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Sucursales</a></li>
+      </ul>
+    </nav>
+    <a href="tel:8139559285" class="header-phone">📞 Llamar</a>
+    <div class="burger" id="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Menú</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Sucursales</a>
+    <a href="tel:8139559285">📞 8139-559-285</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero-reclu">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-tag">Estamos Contratando</span>
+      <h1 class="hero-title">Únete al<br />Equipo <span>Tito's</span></h1>
+      <p class="hero-subtitle">En Tito's no solo servimos las alitas más adictivas del universo — también construimos equipos que disfrutan lo que hacen. ¿Eres tú?</p>
+      <div class="hero-btns">
+        <a href="#vacantes" class="btn-primary">Ver Vacantes 🔥</a>
+        <a href="#aplicar" class="btn-outline">¿Cómo Aplico?</a>
+      </div>
+    </div>
+    <div>
+      <div class="hero-beneficios">
+        <div class="hero-beneficio">
+          <div class="hero-beneficio-icon">💰</div>
+          <div class="hero-beneficio-title">Sueldo Competitivo</div>
+          <div class="hero-beneficio-desc">Salario atractivo con todas las prestaciones de ley.</div>
+        </div>
+        <div class="hero-beneficio">
+          <div class="hero-beneficio-icon">🚀</div>
+          <div class="hero-beneficio-title">Crecimiento</div>
+          <div class="hero-beneficio-desc">Oportunidades reales de desarrollo profesional.</div>
+        </div>
+        <div class="hero-beneficio">
+          <div class="hero-beneficio-icon">🤝</div>
+          <div class="hero-beneficio-title">Buen Ambiente</div>
+          <div class="hero-beneficio-desc">Equipo dinámico, divertido y con buena vibra.</div>
+        </div>
+        <div class="hero-beneficio">
+          <div class="hero-beneficio-icon">🍗</div>
+          <div class="hero-beneficio-title">Descuento Empleado</div>
+          <div class="hero-beneficio-desc">Descuentos en alitas y todo el menú Tito's.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VACANTES -->
+<section class="vacantes-section" id="vacantes">
+  <div class="container">
+    <div class="section-header centered">
+      <span class="section-tag">Posiciones Abiertas</span>
+      <h2 class="section-title">¿Qué <span>Buscamos</span>?</h2>
+      <p class="section-subtitle">Cinco roles clave para seguir siendo las mejores alitas del universo. Si tienes actitud, el resto lo aprendemos juntos.</p>
+    </div>
+    <div class="vacantes-grid">
+
+      <div class="vacante-card">
+        <div class="vacante-icon">🍽️</div>
+        <h3 class="vacante-puesto">Mesero / Mesera</h3>
+        <p class="vacante-desc">La cara de Tito's ante el cliente. Buscamos personas extrovertidas, con actitud de servicio y ganas de hacer que cada visita sea memorable.</p>
+        <div class="vacante-tags">
+          <span class="vacante-tag destacado">Disponible</span>
+          <span class="vacante-tag">Tiempo completo</span>
+          <span class="vacante-tag">Servicio</span>
+        </div>
+        <a href="#formulario" class="btn-vacante">Aplicar a esta vacante</a>
+      </div>
+
+      <div class="vacante-card">
+        <div class="vacante-icon">👋</div>
+        <h3 class="vacante-puesto">Hostess</h3>
+        <p class="vacante-desc">El primer contacto con nuestros clientes. Buscamos personas con buena presentación, habilidades organizativas y que hagan sentir bienvenido a todos.</p>
+        <div class="vacante-tags">
+          <span class="vacante-tag destacado">Disponible</span>
+          <span class="vacante-tag">Tiempo completo</span>
+          <span class="vacante-tag">Atención</span>
+        </div>
+        <a href="#formulario" class="btn-vacante">Aplicar a esta vacante</a>
+      </div>
+
+      <div class="vacante-card">
+        <div class="vacante-icon">🔥</div>
+        <h3 class="vacante-puesto">Parrillero</h3>
+        <p class="vacante-desc">El corazón de Tito's. Responsable de asar las alitas a la perfección. Buscamos experiencia en parrilla y pasión por el producto bien hecho.</p>
+        <div class="vacante-tags">
+          <span class="vacante-tag destacado">Disponible</span>
+          <span class="vacante-tag">Tiempo completo</span>
+          <span class="vacante-tag">Experiencia requerida</span>
+        </div>
+        <a href="#formulario" class="btn-vacante">Aplicar a esta vacante</a>
+      </div>
+
+      <div class="vacante-card">
+        <div class="vacante-icon">🧑‍🍳</div>
+        <h3 class="vacante-puesto">Ayudante de Cocina</h3>
+        <p class="vacante-desc">Apoyo clave en la operación de cocina. Buscamos personas dinámicas, con actitud de equipo y disposición para aprender los estándares Tito's.</p>
+        <div class="vacante-tags">
+          <span class="vacante-tag destacado">Disponible</span>
+          <span class="vacante-tag">Tiempo completo</span>
+          <span class="vacante-tag">Sin experiencia necesaria</span>
+        </div>
+        <a href="#formulario" class="btn-vacante">Aplicar a esta vacante</a>
+      </div>
+
+      <div class="vacante-card">
+        <div class="vacante-icon">👨‍🍳</div>
+        <h3 class="vacante-puesto">Cocinero / Cocinera</h3>
+        <p class="vacante-desc">Preparación de alimentos con base en nuestros estándares. Se requiere experiencia en cocina, conocimiento de inocuidad alimentaria y trabajo en equipo.</p>
+        <div class="vacante-tags">
+          <span class="vacante-tag destacado">Disponible</span>
+          <span class="vacante-tag">Tiempo completo</span>
+          <span class="vacante-tag">Experiencia requerida</span>
+        </div>
+        <a href="#formulario" class="btn-vacante">Aplicar a esta vacante</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CULTURA TITO'S -->
+<section class="cultura-section">
+  <div class="container">
+    <div class="cultura-inner">
+      <div class="cultura-text">
+        <span class="section-tag">Por qué Tito's</span>
+        <h2 class="section-title" style="color:var(--color-white);">Más que un <span>Trabajo</span></h2>
+        <p>En Tito's no sólo servimos alitas increíbles — también cultivamos un ambiente de trabajo dinámico, divertido y donde la gente crece de verdad.</p>
+        <p>Con más de 10 años en el mercado y 12 sucursales en Monterrey, Saltillo y CDMX, somos una empresa que sigue creciendo y que necesita a las personas correctas para seguir haciéndolo.</p>
+        <p>Si tienes actitud, energía y ganas de formar parte de algo que la gente ama de verdad, Tito's es tu lugar.</p>
+      </div>
+      <div class="cultura-img">
+        <img src="https://cdn.prod.website-files.com/67991932757c1d1f1516ca7e/67afbe0dac2cd18c508cc94c_476846795_1185014686317589_8517012612724025850_n.jpg" alt="Equipo Tito's Alitas Adictivas trabajando" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO APLICAR -->
+<section class="aplicar-section" id="aplicar">
+  <div class="container">
+    <div class="section-header centered">
+      <span class="section-tag">Así de Fácil</span>
+      <h2 class="section-title">¿Cómo <span>Aplico</span>?</h2>
+      <p class="section-subtitle">Tres formas de ponerte en contacto con nosotros. Elige la que más te acomode.</p>
+    </div>
+    <div class="aplicar-grid">
+      <div class="aplicar-card">
+        <div class="aplicar-num">1</div>
+        <h3 class="aplicar-title">Formulario Online</h3>
+        <p class="aplicar-desc">Llena el formulario en esta misma página con tu información y la vacante que te interesa. Te contactamos en menos de 48 horas.</p>
+        <a href="#formulario" class="aplicar-link">Ir al formulario →</a>
+      </div>
+      <div class="aplicar-card">
+        <div class="aplicar-num">2</div>
+        <h3 class="aplicar-title">Manda tu CV</h3>
+        <p class="aplicar-desc">Envía tu CV directamente a nuestro correo de reclutamiento con el puesto al que aplicas en el asunto.</p>
+        <a href="mailto:ramiro@titosalitas.com" class="aplicar-link">ramiro@titosalitas.com →</a>
+      </div>
+      <div class="aplicar-card">
+        <div class="aplicar-num">3</div>
+        <h3 class="aplicar-title">Visítanos</h3>
+        <p class="aplicar-desc">Acércate a cualquiera de nuestras sucursales y pregunta por el encargado. Siempre estamos abiertos a conocer gente con buena actitud.</p>
+        <a href="contacto.html" class="aplicar-link">Ver sucursales →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULARIO -->
+<section class="form-section" id="formulario">
+  <div class="container">
+    <div class="form-inner">
+      <div class="form-text">
+        <span class="section-tag">Primer Paso</span>
+        <h2 class="section-title">Manda tu <span>Solicitud</span></h2>
+        <p>Llena el formulario y te contactamos en menos de 48 horas. Sin complicaciones — solo cuéntanos quién eres y qué quieres hacer.</p>
+        <div class="form-contact-items">
+          <div class="form-contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <div class="contact-info-label">Correo RH</div>
+              <div class="contact-info-value">ramiro@titosalitas.com</div>
+            </div>
+          </div>
+          <div class="form-contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="contact-info-label">Teléfono</div>
+              <div class="contact-info-value">8139-559-285</div>
+            </div>
+          </div>
+          <div class="form-contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-info-label">Ciudades</div>
+              <div class="contact-info-value">Monterrey, Saltillo y CDMX</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reclu-form">
+        <form action="https://formsubmit.co/ramiro@titosalitas.com" method="POST">
+          <input type="hidden" name="_subject" value="Nueva solicitud de empleo - Tito's" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://www.titosalitas.com/reclutamiento.html" />
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="81 XXXX XXXX" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="vacante">Vacante de interés</label>
+              <select id="vacante" name="vacante" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="mesero">Mesero / Mesera</option>
+                <option value="hostess">Hostess</option>
+                <option value="parrillero">Parrillero</option>
+                <option value="ayudante">Ayudante de Cocina</option>
+                <option value="cocinero">Cocinero / Cocinera</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="ciudad">Ciudad</label>
+              <select id="ciudad" name="ciudad" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="monterrey">Monterrey</option>
+                <option value="saltillo">Saltillo</option>
+                <option value="cdmx">CDMX</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="experiencia">Experiencia relevante</label>
+            <textarea id="experiencia" name="experiencia" placeholder="Cuéntanos brevemente tu experiencia o por qué quieres trabajar en Tito's..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Enviar Solicitud 🔥</button>
+          <p class="form-note">Te contactamos en menos de 48 horas hábiles.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-reclu">
+  <div class="container">
+    <span class="section-tag" style="background:rgba(255,255,255,0.25);">¿Te late?</span>
+    <h2 class="section-title">El Equipo <span style="color:rgba(255,255,255,0.7)">Te Espera</span></h2>
+    <p>No pierdas tiempo. Las mejores alitas del universo las hacen las mejores personas — y tú podrías ser una de ellas.</p>
+    <a href="mailto:ramiro@titosalitas.com" class="btn-white">Mandar mi CV 📩</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Tito's Alitas Adictivas - Logo" />
+      <p>Las Mejores Alitas del Universo. Alitas 100% asadas a la parrilla, salsas hechas en casa y el mejor ambiente desde 2014.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Menú</h4>
+      <ul>
+        <li><a href="servicios.html">Alitas</a></li>
+        <li><a href="servicios.html">Boneless</a></li>
+        <li><a href="servicios.html">Chicken Tenders</a></li>
+        <li><a href="servicios.html">Hamburguesas</a></li>
+        <li><a href="https://poquitohot.com/" target="_blank">Salsas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="catering.html">Catering</a></li>
+        <li><a href="franquicias.html">Franquicias</a></li>
+        <li><a href="reclutamiento.html">Reclutamiento</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Ciudades</h4>
+      <ul>
+        <li><a href="contacto.html">Monterrey</a></li>
+        <li><a href="contacto.html">Saltillo</a></li>
+        <li><a href="contacto.html">CDMX</a></li>
+        <li><a href="franquicias.html">Próximas ciudades</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© Tito's Alitas Adictivas 2026. Todos los derechos reservados.</span>
+    <div class="social-links">
+      <a href="https://www.instagram.com/titosalitasadictivasoficial/" target="_blank">Instagram</a>
+      <a href="https://www.facebook.com/titosalitasadictivas/" target="_blank">Facebook</a>
+      <a href="https://www.tiktok.com/@titosalitasadictivas" target="_blank">TikTok</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() { document.getElementById('mobile-nav').classList.toggle('open'); }
+</script>
+</body>
+</html>

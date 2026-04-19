@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alitas Asadas en Monterrey | Tito's Alitas Adictivas</title>
+  <meta name="description" content="Las mejores alitas asadas de Monterrey desde 2014. Boneless, tenders, hamburguesas y salsas hechas en casa. 12 sucursales en MTY, Saltillo y CDMX. ¡Ordena ya!" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Tito's Alitas Adictivas" />
+  <link rel="canonical" href="https://www.titosalitas.com/index.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Alitas Asadas en Monterrey | Tito's Alitas Adictivas" />
+  <meta property="og:description" content="Las mejores alitas asadas de Monterrey desde 2014. 12 sucursales en MTY, Saltillo y CDMX. Salsas hechas en casa. ¡Ordena ahora!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.titosalitas.com/index.html" />
+  <meta property="og:image" content="https://www.titosalitas.com/assets/hero-poster.jpg" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Tito's Alitas Adictivas" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alitas Asadas en Monterrey | Tito's Alitas Adictivas" />
+  <meta name="twitter:description" content="Las mejores alitas asadas de Monterrey desde 2014. 12 sucursales en MTY, Saltillo y CDMX. ¡Ordena ahora!" />
+  <meta name="twitter:image" content="https://www.titosalitas.com/assets/hero-poster.jpg" />
+
+  <!-- Schema.org Restaurant -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Tito's Alitas Adictivas",
+    "description": "Restaurante de alitas 100% asadas a la parrilla con salsas hechas en casa. Boneless, chicken tenders, hamburguesas y ambiente. Desde 2014.",
+    "url": "https://www.titosalitas.com",
+    "telephone": "+528139559285",
+    "servesCuisine": ["Alitas", "Pollo", "Americana"],
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Del Estado 203 b Col. Tecnológico",
+      "addressLocality": "Monterrey",
+      "addressRegion": "Nuevo León",
+      "addressCountry": "MX"
+    },
+    "areaServed": ["Monterrey", "San Pedro Garza García", "Santa Catarina", "San Nicolás de los Garza", "Saltillo", "Ciudad de México"],
+    "openingHours": "<!-- REVISAR -->",
+    "image": "https://www.titosalitas.com/assets/hero-poster.jpg",
+    "logo": "https://www.titosalitas.com/assets/logo.png",
+    "sameAs": [
+      "https://www.instagram.com/titosalitasadictivasoficial/",
+      "https://www.facebook.com/titosalitasadictivas/",
+      "https://www.tiktok.com/@titosalitasadictivas"
+    ]
+  }
+  </script>
+
+  <!-- Preload hero -->
+  <link rel="preload" as="image" href="assets/hero-poster.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --color-primary: #FF5500;
+      --color-primary-dark: #CC4400;
+      --color-dark: #111111;
+      --color-dark-2: #1e1e1e;
+      --color-gray: #555555;
+      --color-light-gray: #f2f2f2;
+      --color-light: #fafafa;
+      --color-white: #ffffff;
+      --font-display: 'Bebas Neue', sans-serif;
+      --font-body: 'Work Sans', sans-serif;
+      --radius: 8px;
+      --shadow: 0 4px 20px rgba(0,0,0,0.10);
+      --shadow-md: 0 8px 32px rgba(0,0,0,0.14);
+      --transition: 0.25s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--color-dark); background: var(--color-white); overflow-x: hidden; }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ── HEADER ── */
+    .header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(17,17,17,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--color-primary);
+      transition: var(--transition);
+    }
+    .header-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 24px; height: 68px;
+    }
+    .logo-link img { height: 48px; width: auto; object-fit: contain; }
+    nav ul { display: flex; gap: 32px; align-items: center; }
+    nav a {
+      font-family: var(--font-body); font-weight: 600; font-size: 13px;
+      letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-white);
+      transition: color var(--transition);
+    }
+    nav a:hover, nav a.active { color: var(--color-primary); }
+    .header-phone {
+      background: var(--color-primary); color: var(--color-white);
+      padding: 8px 18px; border-radius: var(--radius);
+      font-weight: 700; font-size: 13px; letter-spacing: 0.5px;
+      transition: background var(--transition);
+    }
+    .header-phone:hover { background: var(--color-primary-dark); }
+
+    /* hamburger */
+    .burger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .burger span { display: block; width: 24px; height: 2px; background: var(--color-white); border-radius: 2px; transition: var(--transition); }
+    .mobile-nav {
+      display: none; flex-direction: column;
+      background: var(--color-dark-2);
+      padding: 16px 24px 24px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .mobile-nav a {
+      color: var(--color-white); font-weight: 600; font-size: 14px;
+      letter-spacing: 1px; text-transform: uppercase;
+      padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.07);
+      transition: color var(--transition);
+    }
+    .mobile-nav a:hover { color: var(--color-primary); }
+    .mobile-nav a:last-child { border-bottom: none; }
+    .mobile-nav.open { display: flex; }
+
+    /* ── HERO ── */
+    .hero-section {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .hero-section video {
+      position: absolute; top: 0; left: 0;
+      width: 100%; height: 100%; object-fit: cover;
+    }
+    .hero-content {
+      position: absolute; bottom: 0; left: 0;
+      width: 100%;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: flex-end;
+      z-index: 2;
+      background: linear-gradient(to top, rgba(0,0,0,0.60) 0%, transparent 40%);
+      color: white; text-align: center; padding: 0 24px 48px;
+    }
+    .hero-eyebrow { display: none; }
+    .hero-title {
+      font-family: var(--font-display); font-size: clamp(14px, 2vw, 22px);
+      color: rgba(255,255,255,0.90); line-height: 1.3; letter-spacing: 1px;
+      text-transform: uppercase; margin-bottom: 20px; font-weight: 600;
+    }
+    .hero-title span { color: var(--color-white); font-weight: 800; }
+    .hero-subtitle {
+      font-size: clamp(16px, 2.5vw, 22px); color: rgba(255,255,255,0.85);
+      font-weight: 400; margin-bottom: 40px; line-height: 1.5;
+    }
+    .hero-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--color-primary); color: var(--color-white);
+      font-weight: 700; font-size: 14px; letter-spacing: 1.5px;
+      text-transform: uppercase; padding: 16px 36px;
+      border-radius: var(--radius); border: 2px solid var(--color-primary);
+      transition: all var(--transition); cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--color-primary-dark); border-color: var(--color-primary-dark); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .btn-secondary {
+      background: transparent; color: var(--color-white);
+      font-weight: 700; font-size: 14px; letter-spacing: 1.5px;
+      text-transform: uppercase; padding: 16px 36px;
+      border-radius: var(--radius); border: 2px solid rgba(255,255,255,0.6);
+      transition: all var(--transition);
+    }
+    .btn-secondary:hover { border-color: var(--color-white); background: rgba(255,255,255,0.1); transform: translateY(-2px); }
+
+    /* ── SECTION BASE ── */
+    section { padding: 100px 24px; }
+    .section-tag {
+      display: inline-block; background: var(--color-primary);
+      color: var(--color-white); font-size: 10px; font-weight: 700;
+      letter-spacing: 3px; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 4px; margin-bottom: 16px;
+    }
+    .section-title {
+      font-family: var(--font-display); font-size: clamp(36px, 6vw, 64px);
+      line-height: 1; letter-spacing: 1px; text-transform: uppercase;
+      color: var(--color-dark); margin-bottom: 16px;
+    }
+    .section-title span { color: var(--color-primary); }
+    .section-subtitle { font-size: 16px; color: var(--color-gray); max-width: 560px; line-height: 1.7; }
+    .section-header { margin-bottom: 60px; }
+    .section-header.centered { text-align: center; }
+    .section-header.centered .section-subtitle { margin: 0 auto; }
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    /* ── POR QUÉ ELEGIRNOS ── */
+    .why { background: var(--color-dark); }
+    .why .section-title { color: var(--color-white); }
+    .why-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 32px;
+    }
+    .why-card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px; padding: 40px 32px;
+      transition: all var(--transition);
+    }
+    .why-card:hover { background: rgba(255,85,0,0.08); border-color: var(--color-primary); transform: translateY(-4px); }
+    .why-icon {
+      font-size: 40px; margin-bottom: 20px; display: block;
+    }
+    .why-card h3 {
+      font-family: var(--font-display); font-size: 28px; color: var(--color-primary);
+      letter-spacing: 1px; text-transform: uppercase; margin-bottom: 12px;
+    }
+    .why-card p { font-size: 15px; color: rgba(255,255,255,0.65); line-height: 1.7; }
+
+    /* ── SERVICIOS / PRODUCTOS ── */
+    .products { background: var(--color-light); }
+    .products-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+    .product-card {
+      background: var(--color-white); border-radius: 12px;
+      overflow: hidden; box-shadow: var(--shadow);
+      transition: all var(--transition);
+    }
+    .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .product-card-img {
+      height: 220px; overflow: hidden;
+    }
+    .product-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+    .product-card:hover .product-card-img img { transform: scale(1.05); }
+    .product-card-body { padding: 28px; }
+    .product-card-body h3 {
+      font-family: var(--font-display); font-size: 26px; color: var(--color-dark);
+      letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px;
+    }
+    .product-card-body p { font-size: 14px; color: var(--color-gray); line-height: 1.65; }
+    .product-tag {
+      display: inline-block; background: var(--color-primary);
+      color: var(--color-white); font-size: 10px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 4px; margin-bottom: 12px;
+    }
+
+    /* ── NÚMEROS ── */
+    .numbers { background: var(--color-primary); padding: 80px 24px; }
+    .numbers-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 40px; text-align: center;
+    }
+    .number-item {}
+    .number-item .num {
+      font-family: var(--font-display); font-size: clamp(56px, 8vw, 80px);
+      color: var(--color-white); line-height: 1; display: block;
+    }
+    .number-item .num-label {
+      font-size: 13px; font-weight: 600; letter-spacing: 2px;
+      text-transform: uppercase; color: rgba(255,255,255,0.8); margin-top: 8px;
+    }
+
+    /* ── SUCURSALES ── */
+    .sucursales { background: var(--color-white); }
+    .ciudades-tabs {
+      display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 48px;
+    }
+    .ciudad-tab {
+      padding: 10px 24px; border-radius: 30px; border: 2px solid var(--color-light-gray);
+      font-weight: 600; font-size: 13px; letter-spacing: 1px; text-transform: uppercase;
+      cursor: pointer; transition: all var(--transition); background: var(--color-white);
+      color: var(--color-gray);
+    }
+    .ciudad-tab.active, .ciudad-tab:hover { background: var(--color-primary); border-color: var(--color-primary); color: var(--color-white); }
+    .sucursales-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .sucursal-card {
+      background: var(--color-light); border-radius: 12px; padding: 28px;
+      border: 1px solid var(--color-light-gray);
+      transition: all var(--transition);
+    }
+    .sucursal-card:hover { border-color: var(--color-primary); box-shadow: var(--shadow); }
+    .sucursal-card h3 {
+      font-family: var(--font-display); font-size: 22px; color: var(--color-dark);
+      letter-spacing: 1px; text-transform: uppercase; margin-bottom: 12px;
+    }
+    .sucursal-info { font-size: 13px; color: var(--color-gray); line-height: 1.7; margin-bottom: 16px; }
+    .sucursal-info strong { color: var(--color-dark); }
+    .sucursal-phones { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+    .sucursal-phones span { white-space: nowrap; }
+    .sucursal-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn-wa {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #25D366; color: var(--color-white);
+      font-weight: 600; font-size: 12px; letter-spacing: 0.5px; text-transform: uppercase;
+      padding: 8px 14px; border-radius: 6px;
+      transition: all var(--transition);
+    }
+    .btn-wa:hover { background: #1ebe5d; }
+    .btn-maps {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--color-light-gray); color: var(--color-dark);
+      font-weight: 600; font-size: 12px; letter-spacing: 0.5px; text-transform: uppercase;
+      padding: 8px 14px; border-radius: 6px;
+      transition: all var(--transition);
+    }
+    .btn-maps:hover { background: var(--color-primary); color: var(--color-white); }
+
+    /* ── SALSAS ── */
+    .salsas-section { background: var(--color-dark); }
+    .salsas-inner {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .salsas-text .section-title { color: var(--color-white); }
+    .salsas-text .section-subtitle { color: rgba(255,255,255,0.65); max-width: 480px; margin-bottom: 36px; }
+    .salsa-productos { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 36px; }
+    .salsa-producto {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px; padding: 20px 24px; flex: 1; min-width: 160px;
+    }
+    .salsa-producto h4 {
+      font-family: var(--font-display); font-size: 22px; color: var(--color-primary);
+      letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px;
+    }
+    .salsa-producto .price {
+      font-size: 18px; font-weight: 700; color: var(--color-white); margin-bottom: 4px;
+    }
+    .salsa-producto .ml { font-size: 12px; color: rgba(255,255,255,0.5); letter-spacing: 1px; }
+    .salsas-img-wrap {
+      border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-md);
+    }
+    .salsas-img-wrap img { width: 100%; height: 420px; object-fit: cover; }
+
+    /* ── CTA FINAL ── */
+    .cta-final {
+      background: linear-gradient(135deg, var(--color-primary) 0%, #cc3300 100%);
+      text-align: center; padding: 100px 24px;
+    }
+    .cta-final .section-title { color: var(--color-white); }
+    .cta-final .section-subtitle { color: rgba(255,255,255,0.85); margin: 0 auto 40px; }
+    .btn-white {
+      background: var(--color-white); color: var(--color-primary);
+      font-weight: 800; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase;
+      padding: 16px 40px; border-radius: var(--radius); border: 2px solid var(--color-white);
+      transition: all var(--transition); display: inline-block;
+    }
+    .btn-white:hover { background: transparent; color: var(--color-white); transform: translateY(-2px); }
+
+    /* ── FOOTER ── */
+    .footer { background: #0a0a0a; padding: 70px 24px 30px; }
+    .footer-grid {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px;
+      padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-brand img { height: 52px; width: auto; margin-bottom: 20px; }
+    .footer-brand p { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; max-width: 280px; }
+    .footer-col h4 {
+      font-family: var(--font-display); font-size: 18px; color: var(--color-white);
+      letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col a { font-size: 14px; color: rgba(255,255,255,0.5); transition: color var(--transition); }
+    .footer-col a:hover { color: var(--color-primary); }
+    .footer-bottom {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center;
+      padding-top: 28px; flex-wrap: wrap; gap: 12px;
+    }
+    .footer-copy { font-size: 13px; color: rgba(255,255,255,0.3); }
+    .social-links { display: flex; gap: 16px; }
+    .social-links a {
+      font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase;
+      color: rgba(255,255,255,0.4); transition: color var(--transition);
+    }
+    .social-links a:hover { color: var(--color-primary); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      section { padding: 70px 20px; }
+      nav { display: none; }
+      .header-phone { display: none; }
+      .burger { display: flex; }
+      .salsas-inner { grid-template-columns: 1fr; gap: 40px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-ctas { flex-direction: column; align-items: center; }
+      .btn-primary, .btn-secondary { width: 100%; max-width: 320px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/logo.png" alt="Tito's Alitas Adictivas - Logo" />
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="servicios.html">Menú</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Sucursales</a></li>
+      </ul>
+    </nav>
+    <a href="tel:8139559285" class="header-phone">📞 Llamar</a>
+    <div class="burger" id="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Menú</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Sucursales</a>
+    <a href="tel:8139559285">📞 8139-559-285</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero-section" id="hero">
+  <video
+    id="heroVideo"
+    src="assets/hero.mp4"
+    poster="assets/hero-poster.jpg"
+    playsinline
+    autoplay
+    muted
+    loop
+    preload="auto"
+  ></video>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Tito's Alitas Adictivas</span>
+    <h1 class="hero-title">¡Estamos listos para <span>atender</span> tu orden!</h1>
+    <div class="hero-ctas">
+      <a href="https://linktr.ee/titosalitasadictivas" target="_blank" class="btn-primary">Hacer Pedido</a>
+      <a href="contacto.html" class="btn-secondary">Ver Sucursales</a>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÉ ELEGIRNOS -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-header centered">
+      <span class="section-tag">Por qué Tito's</span>
+      <h2 class="section-title">Únicas y <span>Originales</span></h2>
+      <p class="section-subtitle" style="color:rgba(255,255,255,0.6)">No hay nada igual. Aquí te decimos por qué.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <span class="why-icon">🔥</span>
+        <h3>100% Asadas</h3>
+        <p>Cuando decimos asadas lo decimos en serio. Nuestras parrillas son el alma de nuestra cocina y por eso nuestro sabor es único.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-icon">🌶️</span>
+        <h3>Adictivas</h3>
+        <p>Hay algo en nuestras salsas que te hará querer regresar una y otra vez. Son hechas en casa y solo puedes encontrarlas en Tito's.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-icon">🍻</span>
+        <h3>Ambiente</h3>
+        <p>Platicar con tus amigos, celebrar una fecha importante, en tu cumpleaños, convivir con la familia — toda ocasión es perfecta para unas Tito's.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-icon">📍</span>
+        <h3>12 Sucursales</h3>
+        <p>Estamos en Monterrey, Saltillo y CDMX. Siempre cerca, siempre listos para atender tu orden.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTOS PRINCIPALES -->
+<section class="products" id="menu">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">El Menú</span>
+      <h2 class="section-title">Lo que más <span>pedimos</span></h2>
+      <p class="section-subtitle">Alitas asadas, boneless, tenders y más. Todo hecho con amor y fuego.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-card-img">
+          <img src="assets/alitas.jpg" alt="Alitas asadas a la parrilla - Tito's Alitas Adictivas" loading="lazy" />
+        </div>
+        <div class="product-card-body">
+          <span class="product-tag">Lo más pedido</span>
+          <h3>Alitas Asadas</h3>
+          <p>La estrella del menú. 100% a la parrilla, bañadas en la salsa de tu elección. Crujientes por fuera, jugosas por dentro.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">
+          <img src="assets/boneless.jpg" alt="Boneless sin hueso bañados en salsa - Tito's Alitas Adictivas" loading="lazy" />
+        </div>
+        <div class="product-card-body">
+          <span class="product-tag">Sin hueso</span>
+          <h3>Boneless</h3>
+          <p>Todo el sabor de Tito's en trozos de pollo sin hueso. Perfectos para compartir o para los que prefieren comer sin ensuciarse.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">
+          <img src="assets/tenders.jpg" alt="Chicken tenders crujientes - Tito's Alitas Adictivas" loading="lazy" />
+        </div>
+        <div class="product-card-body">
+          <span class="product-tag">Clásico</span>
+          <h3>Chicken Tenders</h3>
+          <p>Tiras de pechuga crujiente bañadas en tus salsas favoritas. Un clásico que nunca falla en la mesa de Tito's.</p>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top: 48px;">
+      <a href="servicios.html" class="btn-primary">Ver Menú Completo</a>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS DE CONFIANZA -->
+<section class="numbers">
+  <div class="container">
+    <div class="numbers-grid">
+      <div class="number-item">
+        <span class="num">+10</span>
+        <span class="num-label">Años de experiencia</span>
+      </div>
+      <div class="number-item">
+        <span class="num">12</span>
+        <span class="num-label">Sucursales activas</span>
+      </div>
+      <div class="number-item">
+        <span class="num">3</span>
+        <span class="num-label">Ciudades: MTY · SLW · CDMX</span>
+      </div>
+      <div class="number-item">
+        <span class="num">∞</span>
+        <span class="num-label">Salsas adictivas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUCURSALES (preview) -->
+<section class="sucursales" id="sucursales">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Encuéntranos</span>
+      <h2 class="section-title">Nuestras <span>Sucursales</span></h2>
+      <p class="section-subtitle">MTY · Saltillo · CDMX — Siempre cerca de ti.</p>
+    </div>
+    <div class="sucursales-grid">
+      <div class="sucursal-card">
+        <h3>Tecnológico</h3>
+        <div class="sucursal-info">
+          <p>Av. Del Estado 203 b Col. Tecnológico, Monterrey.</p>
+          <p class="sucursal-phones"><span><strong>WA:</strong> 8134174117</span><span><strong>TEL:</strong> 8139559285</span></p>
+        </div>
+        <div class="sucursal-btns">
+          <a href="https://wa.me/528134174117" target="_blank" class="btn-wa">WhatsApp</a>
+          <a href="https://maps.app.goo.gl/mSp796DnZLhBeqnz9" target="_blank" class="btn-maps">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="sucursal-card">
+        <h3>Valle</h3>
+        <div class="sucursal-info">
+          <p>Plaza Tanarah, Av. José Vasconcelos #345 L303, San Pedro Garza García.</p>
+          <p class="sucursal-phones"><span><strong>WA:</strong> 8111816891</span><span><strong>TEL:</strong> 8127456070</span></p>
+        </div>
+        <div class="sucursal-btns">
+          <a href="https://wa.me/528111816891" target="_blank" class="btn-wa">WhatsApp</a>
+          <a href="https://maps.app.goo.gl/FJEFy5LMxjaLEDc46" target="_blank" class="btn-maps">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="sucursal-card">
+        <h3>Barrio Antiguo</h3>
+        <div class="sucursal-info">
+          <p>Mercado Barrio Antiguo, José María Morelos #839 - L30, Monterrey.</p>
+          <p class="sucursal-phones"><span><strong>WA:</strong> 8125766944</span><span><strong>TEL:</strong> 8111643642</span></p>
+        </div>
+        <div class="sucursal-btns">
+          <a href="https://wa.me/528125766944" target="_blank" class="btn-wa">WhatsApp</a>
+          <a href="https://maps.app.goo.gl/ow3N9fxsf5s74rnYA" target="_blank" class="btn-maps">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="sucursal-card">
+        <h3>San Patricio · Saltillo</h3>
+        <div class="sucursal-info">
+          <p>Blvd Luis Donaldo Colosio #1771 Local 9, Col. San Patricio, Saltillo.</p>
+          <p class="sucursal-phones"><span><strong>WA:</strong> 8448791158</span><span><strong>TEL:</strong> 8446882233</span></p>
+        </div>
+        <div class="sucursal-btns">
+          <a href="https://wa.me/528448791158" target="_blank" class="btn-wa">WhatsApp</a>
+          <a href="https://maps.app.goo.gl/SYKtg6knxhbC6RCE7" target="_blank" class="btn-maps">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="sucursal-card">
+        <h3>Escandón · CDMX</h3>
+        <div class="sucursal-info">
+          <p>Unión 18, Escandón II Secc, M.H 11800, CDMX.</p>
+          <p class="sucursal-phones"><span><strong>WA:</strong> 5568896539</span><span><strong>TEL:</strong> 5568896539</span></p>
+        </div>
+        <div class="sucursal-btns">
+          <a href="https://wa.me/525568896539" target="_blank" class="btn-wa">WhatsApp</a>
+          <a href="https://maps.app.goo.gl/C2hLZEBWEVZxs91D8" target="_blank" class="btn-maps">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="sucursal-card" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:var(--color-primary);border-color:var(--color-primary);">
+        <h3 style="color:var(--color-white);font-size:28px;">¡+7 más!</h3>
+        <p style="color:rgba(255,255,255,0.85);font-size:14px;margin-bottom:20px;">Las Torres, Carretera, Vía Cordillera, San Jerónimo, San Nicolás, Distrito V, Los González.</p>
+        <a href="contacto.html" class="btn-white">Ver todas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SALSAS -->
+<section class="salsas-section" id="salsas">
+  <div class="container">
+    <div class="salsas-inner">
+      <div class="salsas-text">
+        <span class="section-tag">¡Llevele la Salsa!</span>
+        <h2 class="section-title">La Salsa del <span>Noreste</span></h2>
+        <p class="section-subtitle">No hay límites para nuestras salsas. Nacieron bañando alitas, pero ¿por qué detenerse ahí? Pónselas a todo — tacos, tostadas, tortas, quesadillas, pizzas, botanas, fruta... Solo al cereal no, porque se corta la leche.</p>
+        <div class="salsa-productos">
+          <div class="salsa-producto">
+            <h4>Tito's Original</h4>
+            <div class="price">$95 MXN</div>
+            <div class="ml">250 ML</div>
+          </div>
+          <div class="salsa-producto">
+            <h4>Habanero</h4>
+            <div class="price">$95 MXN</div>
+            <div class="ml">250 ML</div>
+          </div>
+        </div>
+        <a href="https://poquitohot.com/" target="_blank" class="btn-primary">Comprar Salsas Online</a>
+      </div>
+      <div class="salsas-img-wrap">
+        <img src="https://cdn.prod.website-files.com/67991932757c1d1f1516ca7e/6931921f3882ecdddc9e8b00_WhatsApp%20Image%202025-12-03%20at%2012.16.32%20PM.jpeg" alt="Salsas adictivas Tito's Original y Habanero - Tito's Alitas Adictivas" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="container">
+    <span class="section-tag" style="background:rgba(255,255,255,0.25)">¿Listo?</span>
+    <h2 class="section-title" style="color:var(--color-white)">¿Bueno y el <span style="color:rgba(255,255,255,0.7)">Pedido?</span></h2>
+    <p class="section-subtitle" style="color:rgba(255,255,255,0.85);margin:0 auto 40px;">Ordena en línea o visita la sucursal más cercana. Siempre listos para atenderte.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="https://linktr.ee/titosalitasadictivas" target="_blank" class="btn-white">🔥 Hacer Pedido Ahora</a>
+      <a href="contacto.html" class="btn-secondary" style="color:white;border-color:rgba(255,255,255,0.6);">Ver Sucursales</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Tito's Alitas Adictivas - Logo" />
+      <p>Las Mejores Alitas del Universo. Alitas 100% asadas a la parrilla, salsas hechas en casa y el mejor ambiente desde 2014.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Menú</h4>
+      <ul>
+        <li><a href="servicios.html">Alitas</a></li>
+        <li><a href="servicios.html">Boneless</a></li>
+        <li><a href="servicios.html">Chicken Tenders</a></li>
+        <li><a href="servicios.html">Hamburguesas</a></li>
+        <li><a href="https://poquitohot.com/" target="_blank">Salsas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="catering.html">Catering</a></li>
+        <li><a href="franquicias.html">Franquicias</a></li>
+        <li><a href="reclutamiento.html">Reclutamiento</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Ciudades</h4>
+      <ul>
+        <li><a href="contacto.html">Monterrey</a></li>
+        <li><a href="contacto.html">Saltillo</a></li>
+        <li><a href="contacto.html">CDMX</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© Tito's Alitas Adictivas 2026. Todos los derechos reservados.</span>
+    <div class="social-links">
+      <a href="https://www.instagram.com/titosalitasadictivasoficial/" target="_blank">Instagram</a>
+      <a href="https://www.facebook.com/titosalitasadictivas/" target="_blank">Facebook</a>
+      <a href="https://www.tiktok.com/@titosalitasadictivas" target="_blank">TikTok</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('mobile-nav').classList.toggle('open');
+  }
+  // Header shrink on scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('header').style.padding = window.scrollY > 60 ? '0' : '';
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catering y Eventos | Tito's Alitas Adictivas</title>
+  <meta name="description" content="Llevamos las alitas más adictivas del universo hasta tu evento. Catering, Fiesta Tito's, Box Lunches y Eventos Masivos en MTY, Saltillo y CDMX." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Tito's Alitas Adictivas" />
+  <link rel="canonical" href="https://www.titosalitas.com/catering.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Catering y Eventos | Tito's Alitas Adictivas" />
+  <meta property="og:description" content="Llevamos las alitas más adictivas del universo hasta tu evento. Cumpleaños, bodas, eventos corporativos y más." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.titosalitas.com/catering.html" />
+  <meta property="og:image" content="https://www.titosalitas.com/assets/alitas.jpg" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Tito's Alitas Adictivas" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Catering y Eventos | Tito's Alitas Adictivas" />
+  <meta name="twitter:description" content="Llevamos las alitas más adictivas del universo hasta tu evento." />
+  <meta name="twitter:image" content="https://www.titosalitas.com/assets/alitas.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-primary: #FF5500;
+      --color-primary-dark: #CC4400;
+      --color-dark: #111111;
+      --color-dark-2: #1e1e1e;
+      --color-gray: #555555;
+      --color-light-gray: #f2f2f2;
+      --color-light: #fafafa;
+      --color-white: #ffffff;
+      --font-display: 'Bebas Neue', sans-serif;
+      --font-body: 'Work Sans', sans-serif;
+      --radius: 8px;
+      --shadow: 0 4px 20px rgba(0,0,0,0.10);
+      --shadow-md: 0 8px 32px rgba(0,0,0,0.14);
+      --transition: 0.25s ease;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--color-dark); background: var(--color-white); overflow-x: hidden; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* HEADER */
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(17,17,17,0.96); backdrop-filter: blur(8px); border-bottom: 2px solid var(--color-primary); }
+    .header-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; height: 68px; }
+    .logo-link img { height: 48px; width: auto; object-fit: contain; }
+    nav ul { display: flex; gap: 32px; align-items: center; }
+    nav a { font-family: var(--font-body); font-weight: 600; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-white); transition: color var(--transition); }
+    nav a:hover, nav a.active { color: var(--color-primary); }
+    .header-phone { background: var(--color-primary); color: var(--color-white); padding: 8px 18px; border-radius: var(--radius); font-weight: 700; font-size: 13px; letter-spacing: 0.5px; transition: background var(--transition); }
+    .header-phone:hover { background: var(--color-primary-dark); }
+    .burger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .burger span { display: block; width: 24px; height: 2px; background: var(--color-white); border-radius: 2px; }
+    .mobile-nav { display: none; flex-direction: column; background: var(--color-dark-2); padding: 16px 24px 24px; border-top: 1px solid rgba(255,255,255,0.08); }
+    .mobile-nav a { color: var(--color-white); font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.07); transition: color var(--transition); }
+    .mobile-nav a:hover { color: var(--color-primary); }
+    .mobile-nav a:last-child { border-bottom: none; }
+    .mobile-nav.open { display: flex; }
+
+    /* HERO */
+    .hero-catering {
+      min-height: 92vh;
+      background: linear-gradient(135deg, #0d0d0d 0%, #2a1000 60%, #1a0800 100%);
+      display: flex; align-items: center;
+      padding: 120px 24px 80px;
+      position: relative; overflow: hidden;
+    }
+    .hero-catering::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('assets/alitas.jpg') center/cover no-repeat;
+      opacity: 0.12;
+    }
+    .hero-catering::after {
+      content: '';
+      position: absolute; bottom: 0; left: 0; right: 0; height: 120px;
+      background: linear-gradient(to bottom, transparent, var(--color-white));
+    }
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto; position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .hero-tag { display: inline-block; background: var(--color-primary); color: var(--color-white); font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 6px 16px; border-radius: 4px; margin-bottom: 24px; }
+    .hero-title { font-family: var(--font-display); font-size: clamp(56px, 8vw, 100px); color: var(--color-white); line-height: 0.92; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 28px; }
+    .hero-title span { color: var(--color-primary); }
+    .hero-subtitle { font-size: 17px; color: rgba(255,255,255,0.72); line-height: 1.7; margin-bottom: 40px; max-width: 480px; }
+    .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn-primary { background: var(--color-primary); color: var(--color-white); font-weight: 700; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 16px 36px; border-radius: var(--radius); border: 2px solid var(--color-primary); transition: all var(--transition); display: inline-block; }
+    .btn-primary:hover { background: var(--color-primary-dark); border-color: var(--color-primary-dark); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: var(--color-white); font-weight: 700; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 16px 36px; border-radius: var(--radius); border: 2px solid rgba(255,255,255,0.35); transition: all var(--transition); display: inline-block; }
+    .btn-outline:hover { border-color: var(--color-white); background: rgba(255,255,255,0.08); transform: translateY(-2px); }
+
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .hero-stat { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 28px 20px; text-align: center; backdrop-filter: blur(4px); }
+    .hero-stat-num { font-family: var(--font-display); font-size: 52px; color: var(--color-primary); line-height: 1; }
+    .hero-stat-label { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 6px; letter-spacing: 0.5px; line-height: 1.4; }
+
+    /* SECTIONS */
+    section { padding: 90px 24px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-tag { display: inline-block; background: var(--color-primary); color: var(--color-white); font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 5px 14px; border-radius: 4px; margin-bottom: 16px; }
+    .section-title { font-family: var(--font-display); font-size: clamp(36px, 5vw, 60px); line-height: 1; letter-spacing: 1px; text-transform: uppercase; color: var(--color-dark); margin-bottom: 16px; }
+    .section-title span { color: var(--color-primary); }
+    .section-subtitle { font-size: 16px; color: var(--color-gray); max-width: 560px; line-height: 1.7; margin-bottom: 56px; }
+    .section-header { margin-bottom: 56px; }
+
+    /* SERVICIOS CARDS */
+    .servicios-section { background: var(--color-light); }
+    .servicios-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .servicio-card {
+      background: var(--color-white); border-radius: 16px; overflow: hidden;
+      box-shadow: var(--shadow); border: 1px solid var(--color-light-gray);
+      transition: all var(--transition);
+    }
+    .servicio-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: var(--color-primary); }
+    .servicio-img { overflow: hidden; }
+    .servicio-img img { width: 100%; height: auto; object-fit: contain; transition: transform 0.4s ease; display: block; }
+    .servicio-card:hover .servicio-img img { transform: scale(1.02); }
+    .servicio-body { padding: 24px 28px; }
+    .servicio-tag { display: inline-block; background: var(--color-primary); color: var(--color-white); font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 4px 12px; border-radius: 4px; margin-bottom: 14px; }
+    .servicio-title { font-family: var(--font-display); font-size: 36px; color: var(--color-dark); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; line-height: 1; }
+    .servicio-title span { color: var(--color-primary); }
+    .servicio-desc { font-size: 14px; color: var(--color-gray); line-height: 1.75; margin-bottom: 24px; }
+    .servicio-features { display: flex; flex-direction: column; gap: 8px; margin-bottom: 28px; }
+    .servicio-feature { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--color-gray); }
+    .servicio-feature::before { content: '✓'; color: var(--color-primary); font-weight: 700; font-size: 14px; flex-shrink: 0; }
+
+    /* CÓMO FUNCIONA */
+    .proceso-section { background: var(--color-dark); }
+    .proceso-section .section-title { color: var(--color-white); }
+    .proceso-section .section-subtitle { color: rgba(255,255,255,0.6); }
+    .proceso-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+    .proceso-step { text-align: center; position: relative; }
+    .proceso-step:not(:last-child)::after {
+      content: '→';
+      position: absolute; top: 28px; right: -16px;
+      color: var(--color-primary); font-size: 24px; font-weight: 700;
+    }
+    .paso-num { width: 64px; height: 64px; border-radius: 50%; background: var(--color-primary); color: var(--color-white); font-family: var(--font-display); font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
+    .paso-title { font-family: var(--font-display); font-size: 22px; color: var(--color-white); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+    .paso-desc { font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.65; }
+
+    /* FORMULARIO */
+    .form-section { background: var(--color-white); }
+    .form-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .form-text .section-title { margin-bottom: 20px; }
+    .form-text p { font-size: 15px; color: var(--color-gray); line-height: 1.75; margin-bottom: 32px; }
+    .form-contact-items { display: flex; flex-direction: column; gap: 20px; }
+    .form-contact-item { display: flex; align-items: center; gap: 14px; }
+    .contact-icon { width: 44px; height: 44px; border-radius: 10px; background: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+    .contact-info-label { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--color-primary); margin-bottom: 2px; }
+    .contact-info-value { font-size: 15px; font-weight: 600; color: var(--color-dark); }
+
+    .catering-form { background: var(--color-light); border-radius: 20px; padding: 40px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-group label { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-dark); }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 12px 16px; border: 2px solid var(--color-light-gray); border-radius: var(--radius);
+      font-family: var(--font-body); font-size: 14px; color: var(--color-dark);
+      background: var(--color-white); transition: border-color var(--transition); outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--color-primary); }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-submit { width: 100%; padding: 16px; background: var(--color-primary); color: var(--color-white); font-family: var(--font-body); font-weight: 800; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; border: none; border-radius: var(--radius); cursor: pointer; transition: all var(--transition); }
+    .form-submit:hover { background: var(--color-primary-dark); transform: translateY(-2px); }
+    .form-note { font-size: 12px; color: var(--color-gray); text-align: center; margin-top: 12px; }
+
+    /* CTA FINAL */
+    .cta-catering {
+      background: linear-gradient(135deg, var(--color-primary) 0%, #cc3300 100%);
+      text-align: center; padding: 100px 24px;
+    }
+    .cta-catering .section-title { color: var(--color-white); margin-bottom: 20px; }
+    .cta-catering p { font-size: 17px; color: rgba(255,255,255,0.85); max-width: 560px; margin: 0 auto 40px; line-height: 1.7; }
+    .btn-white { background: var(--color-white); color: var(--color-primary); font-weight: 800; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 18px 44px; border-radius: var(--radius); border: 2px solid var(--color-white); transition: all var(--transition); display: inline-block; }
+    .btn-white:hover { background: transparent; color: var(--color-white); transform: translateY(-2px); }
+
+    /* FOOTER */
+    .footer { background: #0a0a0a; padding: 70px 24px 30px; }
+    .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-brand img { height: 52px; width: auto; margin-bottom: 20px; }
+    .footer-brand p { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; max-width: 280px; }
+    .footer-col h4 { font-family: var(--font-display); font-size: 18px; color: var(--color-white); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col a { font-size: 14px; color: rgba(255,255,255,0.5); transition: color var(--transition); }
+    .footer-col a:hover { color: var(--color-primary); }
+    .footer-bottom { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding-top: 28px; flex-wrap: wrap; gap: 12px; }
+    .footer-copy { font-size: 13px; color: rgba(255,255,255,0.3); }
+    .social-links { display: flex; gap: 16px; }
+    .social-links a { font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.4); transition: color var(--transition); }
+    .social-links a:hover { color: var(--color-primary); }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+      .hero-stats { grid-template-columns: repeat(3, 1fr); }
+      .proceso-grid { grid-template-columns: repeat(2, 1fr); }
+      .proceso-step:nth-child(2)::after { display: none; }
+    }
+    @media (max-width: 900px) {
+      .servicios-grid { grid-template-columns: 1fr; }
+      .form-inner { grid-template-columns: 1fr; gap: 48px; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      nav { display: none; }
+      .header-phone { display: none; }
+      .burger { display: flex; }
+      .hero-stats { grid-template-columns: 1fr 1fr; }
+      .proceso-grid { grid-template-columns: 1fr 1fr; }
+      .proceso-step::after { display: none !important; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 480px) {
+      .hero-stats { grid-template-columns: 1fr; }
+      .proceso-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/logo.png" alt="Tito's Alitas Adictivas - Logo" />
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Menú</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Sucursales</a></li>
+      </ul>
+    </nav>
+    <a href="tel:8139559285" class="header-phone">📞 Llamar</a>
+    <div class="burger" id="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Menú</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Sucursales</a>
+    <a href="tel:8139559285">📞 8139-559-285</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero-catering">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <span class="hero-tag">Eventos &amp; Catering</span>
+      <h1 class="hero-title">Tu Evento,<br />Nuestras <span>Alitas</span></h1>
+      <p class="hero-subtitle">Llevamos el sabor que hace adictos a donde tú estés. Cumpleaños, bodas, eventos corporativos, graduaciones — Tito's se adapta a tu celebración.</p>
+      <div class="hero-btns">
+        <a href="#cotizar" class="btn-primary">Solicitar Cotización 🔥</a>
+        <a href="#servicios" class="btn-outline">Ver Servicios</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">12+</div>
+          <div class="hero-stat-label">Sucursales disponibles</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">10</div>
+          <div class="hero-stat-label">Años de experiencia</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">3</div>
+          <div class="hero-stat-label">Ciudades: MTY, SLW, CDMX</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="servicios-section" id="servicios">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Lo que ofrecemos</span>
+      <h2 class="section-title">Servicios de <span>Catering</span></h2>
+      <p class="section-subtitle">Cuatro formatos diseñados para que nunca falte el sabor, sin importar el tamaño de tu evento.</p>
+    </div>
+    <div class="servicios-grid">
+
+      <div class="servicio-card">
+        <div class="servicio-img">
+          <img src="https://cdn.prod.website-files.com/67991932757c1d1f1516ca7e/67c1d5a0f3f8b28b92b179cd_Imagen%20de%20WhatsApp%202025-02-27%20a%20las%2014.36.24_b94d7fc6web%20(1).webp" alt="Catering Tito's Alitas Adictivas" loading="lazy" />
+        </div>
+        <div class="servicio-body">
+          <span class="servicio-tag">El Clásico</span>
+          <h3 class="servicio-title">Catering <span>Tito's</span></h3>
+          <p class="servicio-desc">El servicio completo de Tito's en tu evento. Montamos una estación de alitas asadas con todas las salsas, dips y acompañamientos. Tu gente come como en sucursal, pero donde tú quieras.</p>
+          <div class="servicio-features">
+            <div class="servicio-feature">Alitas 100% asadas a la parrilla</div>
+            <div class="servicio-feature">Todas las salsas disponibles</div>
+            <div class="servicio-feature">Montaje y desmontaje incluido</div>
+            <div class="servicio-feature">Personal de servicio</div>
+            <div class="servicio-feature">Desde 50 personas</div>
+          </div>
+          <a href="#cotizar" class="btn-primary">Cotizar Este Servicio</a>
+        </div>
+      </div>
+
+      <div class="servicio-card">
+        <div class="servicio-img">
+          <img src="https://cdn.prod.website-files.com/67991932757c1d1f1516ca7e/67afbe0dac2cd18c508cc94c_476846795_1185014686317589_8517012612724025850_n.jpg" alt="Fiesta Tito's - Catering para fiestas" loading="lazy" />
+        </div>
+        <div class="servicio-body">
+          <span class="servicio-tag">Para Celebrar</span>
+          <h3 class="servicio-title">Fiesta <span>Tito's</span></h3>
+          <p class="servicio-desc">¿Cumpleaños, graduación, boda, bautizo? La Fiesta Tito's es el paquete perfecto para eventos sociales. Decoración temática Tito's, música y las alitas más adictivas del universo.</p>
+          <div class="servicio-features">
+            <div class="servicio-feature">Paquete completo para fiestas</div>
+            <div class="servicio-feature">Decoración temática disponible</div>
+            <div class="servicio-feature">Alitas, boneless y tenders</div>
+            <div class="servicio-feature">Salsas adictivas hechas en casa</div>
+            <div class="servicio-feature">Personalizable a tu evento</div>
+          </div>
+          <a href="#cotizar" class="btn-primary">Cotizar Este Servicio</a>
+        </div>
+      </div>
+
+      <div class="servicio-card">
+        <div class="servicio-img">
+          <img src="https://cdn.prod.website-files.com/67991932757c1d1f1516ca7e/67afbcbd874ede07fa53c49d_IMG_0844(1)wep%20(1).webp" alt="Box Lunches Tito's - Almuerzos para empresas" loading="lazy" />
+        </div>
+        <div class="servicio-body">
+          <span class="servicio-tag">Corporativo</span>
+          <h3 class="servicio-title">Box <span>Lunches</span></h3>
+          <p class="servicio-desc">Ideal para reuniones de trabajo, capacitaciones o cualquier evento corporativo. Cajas individuales con alitas, boneless o tenders, acompañamientos y salsas. Sin filas, sin desorden.</p>
+          <div class="servicio-features">
+            <div class="servicio-feature">Cajas individuales listas</div>
+            <div class="servicio-feature">Opciones de alitas, boneless o tenders</div>
+            <div class="servicio-feature">Entrega en tu oficina o sede</div>
+            <div class="servicio-feature">Ideal para 10 a 500 personas</div>
+            <div class="servicio-feature">Pedido con 48h de anticipación</div>
+          </div>
+          <a href="#cotizar" class="btn-primary">Cotizar Este Servicio</a>
+        </div>
+      </div>
+
+      <div class="servicio-card">
+        <div class="servicio-img">
+          <img src="https://cdn.prod.website-files.com/67991932757c1d1f1516ca7e/67afbca6bb380801bba7ba83_confetti-fireworks-crowd-music-festival2.jpg" alt="Eventos Masivos Tito's - Festivales y grandes eventos" loading="lazy" />
+        </div>
+        <div class="servicio-body">
+          <span class="servicio-tag">Gran Escala</span>
+          <h3 class="servicio-title">Eventos <span>Masivos</span></h3>
+          <p class="servicio-desc">Festivales, conciertos, torneos, eventos masivos — Tito's tiene la capacidad y la experiencia para atender miles de personas. Montamos nuestra operación completa en tu locación.</p>
+          <div class="servicio-features">
+            <div class="servicio-feature">Para eventos de 500+ personas</div>
+            <div class="servicio-feature">Operación completa in-situ</div>
+            <div class="servicio-feature">Múltiples estaciones de servicio</div>
+            <div class="servicio-feature">Coordinador de evento asignado</div>
+            <div class="servicio-feature">Disponible en MTY, SLW y CDMX</div>
+          </div>
+          <a href="#cotizar" class="btn-primary">Cotizar Este Servicio</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="proceso-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Simple y Rápido</span>
+      <h2 class="section-title" style="color:var(--color-white);">¿Cómo <span>Funciona</span>?</h2>
+      <p class="section-subtitle" style="color:rgba(255,255,255,0.6);">En 4 pasos tenemos tu evento listo para que disfrutes sin preocuparte por la comida.</p>
+    </div>
+    <div class="proceso-grid">
+      <div class="proceso-step">
+        <div class="paso-num">1</div>
+        <h3 class="paso-title">Cotiza</h3>
+        <p class="paso-desc">Llena el formulario con los detalles de tu evento: fecha, lugar, número de personas y tipo de servicio. Sin compromiso.</p>
+      </div>
+      <div class="proceso-step">
+        <div class="paso-num">2</div>
+        <h3 class="paso-title">Confirmamos</h3>
+        <p class="paso-desc">Nos ponemos en contacto en menos de 24 horas con una propuesta personalizada y el presupuesto exacto para tu evento.</p>
+      </div>
+      <div class="proceso-step">
+        <div class="paso-num">3</div>
+        <h3 class="paso-title">Preparamos</h3>
+        <p class="paso-desc">Coordinamos todo: montaje, personal, equipo y las alitas más frescas. Tú solo disfruta el día de tu evento.</p>
+      </div>
+      <div class="proceso-step">
+        <div class="paso-num">4</div>
+        <h3 class="paso-title">¡A comer!</h3>
+        <p class="paso-desc">Llegamos a tiempo, montamos todo y tu gente disfruta las alitas más adictivas del universo. Así de fácil.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULARIO -->
+<section class="form-section" id="cotizar">
+  <div class="container">
+    <div class="form-inner">
+      <div class="form-text">
+        <span class="section-tag">Hablemos</span>
+        <h2 class="section-title">Solicita tu <span>Cotización</span></h2>
+        <p>Cuéntanos sobre tu evento y te respondemos en menos de 24 horas con una propuesta a la medida. Sin compromiso, sin letra chica.</p>
+        <div class="form-contact-items">
+          <div class="form-contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="contact-info-label">Teléfono</div>
+              <div class="contact-info-value">8139-559-285</div>
+            </div>
+          </div>
+          <div class="form-contact-item">
+            <div class="contact-icon">💬</div>
+            <div>
+              <div class="contact-info-label">WhatsApp</div>
+              <div class="contact-info-value">8134-174-117</div>
+            </div>
+          </div>
+          <div class="form-contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-info-label">Ciudades</div>
+              <div class="contact-info-value">Monterrey, Saltillo y CDMX</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="catering-form">
+        <form action="https://formsubmit.co/osam365x@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nueva solicitud de catering - Tito's" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://www.titosalitas.com/catering.html" />
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="81 XXXX XXXX" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="servicio">Tipo de servicio</label>
+              <select id="servicio" name="servicio" required>
+                <option value="" disabled selected>Selecciona uno</option>
+                <option value="catering">Catering Tito's</option>
+                <option value="fiesta">Fiesta Tito's</option>
+                <option value="boxlunches">Box Lunches</option>
+                <option value="masivo">Evento Masivo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="personas">No. de personas</label>
+              <select id="personas" name="personas" required>
+                <option value="" disabled selected>Aprox.</option>
+                <option value="10-50">10 – 50</option>
+                <option value="50-150">50 – 150</option>
+                <option value="150-500">150 – 500</option>
+                <option value="500+">Más de 500</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fecha">Fecha del evento</label>
+            <input type="date" id="fecha" name="fecha" required />
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Cuéntanos más</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Tipo de evento, lugar, ciudad, algo especial que necesites..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Enviar Solicitud 🔥</button>
+          <p class="form-note">Te contactamos en menos de 24 horas hábiles.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-catering">
+  <div class="container">
+    <span class="section-tag" style="background:rgba(255,255,255,0.25);">¿Listo?</span>
+    <h2 class="section-title">¿Hablamos de <span style="color:rgba(255,255,255,0.7)">Tu Evento</span>?</h2>
+    <p>No dejes que la comida sea lo que falle en tu celebración. Con Tito's, eso nunca pasa.</p>
+    <a href="https://wa.me/528134174117?text=Hola!%20Quiero%20cotizar%20catering%20para%20mi%20evento." target="_blank" class="btn-white">WhatsApp Directo 💬</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Tito's Alitas Adictivas - Logo" />
+      <p>Las Mejores Alitas del Universo. Alitas 100% asadas a la parrilla, salsas hechas en casa y el mejor ambiente desde 2014.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Menú</h4>
+      <ul>
+        <li><a href="servicios.html">Alitas</a></li>
+        <li><a href="servicios.html">Boneless</a></li>
+        <li><a href="servicios.html">Chicken Tenders</a></li>
+        <li><a href="servicios.html">Hamburguesas</a></li>
+        <li><a href="https://poquitohot.com/" target="_blank">Salsas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="catering.html">Catering</a></li>
+        <li><a href="franquicias.html">Franquicias</a></li>
+        <li><a href="reclutamiento.html">Reclutamiento</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Ciudades</h4>
+      <ul>
+        <li><a href="contacto.html">Monterrey</a></li>
+        <li><a href="contacto.html">Saltillo</a></li>
+        <li><a href="contacto.html">CDMX</a></li>
+        <li><a href="franquicias.html">Próximas ciudades</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© Tito's Alitas Adictivas 2026. Todos los derechos reservados.</span>
+    <div class="social-links">
+      <a href="https://www.instagram.com/titosalitasadictivasoficial/" target="_blank">Instagram</a>
+      <a href="https://www.facebook.com/titosalitasadictivas/" target="_blank">Facebook</a>
+      <a href="https://www.tiktok.com/@titosalitasadictivas" target="_blank">TikTok</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() { document.getElementById('mobile-nav').classList.toggle('open'); }
+</script>
+</body>
+</html>
